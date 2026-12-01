@@ -596,5 +596,6 @@ router.delete('/admin/tailscale-auth-keys/imported/:id', (req, res) => {
 
 app.use('/api', router);
 app.use('/.netlify/functions/api', router);
+app.use('/', router);
 
 module.exports.handler = serverless(app);
